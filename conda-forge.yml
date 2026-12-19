@@ -10,7 +10,7 @@ github:
 test: native
 bot:
   automerge: true
-  inspection: hint
+  inspection: disabled
   version_updates:
     sources:
       - npm
