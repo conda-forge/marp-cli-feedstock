@@ -10,8 +10,9 @@ github:
 test: native
 bot:
   automerge: true
-  inspection: update-grayskull
-  check_solvable: true
-  run_deps_from_wheel: true
+  inspection: hint
+  version_updates:
+    sources:
+      - npm
 conda_install_tool: pixi
 conda_build_tool: rattler-build
