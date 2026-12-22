@@ -5,7 +5,7 @@
 
 [workspace]
 name = "marp-cli-feedstock"
-version = "2026.12.21"  # conda-smithy version used to generate this file
+version = "2026.12.22"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/marp-cli-feedstock"
 authors = ["@conda-forge/marp-cli"]
 channels = ["conda-forge"]
