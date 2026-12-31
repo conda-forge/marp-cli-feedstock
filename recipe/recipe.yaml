@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "4.5.1"
+  version: "4.5.2"
 
 package:
   name: marp-cli
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@marp-team/marp-cli/-/marp-cli-${{ version }}.tgz
-  sha256: d7702c0cc55af571cc8085c1948fb21d67f57f547a6b3f2793e27a73e677dce9
+  sha256: 4a256ccf0155ebc28310338a1df298e308d0ff68998897bacdcd80cf689fd855
 
 build:
   number: 0
